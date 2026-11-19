@@ -13,4 +13,9 @@ class FraisService
         $liste = Frais::query()->where('id_visiteur', '=', $id_visiteur)->get();
         return $liste;
     }
+
+    public function saveFrais($frais) 
+    {
+        $frais->save();
+    }
 }

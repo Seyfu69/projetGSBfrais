@@ -13,3 +13,6 @@ Route::post('/authentifier', [ VisiteurController::class, 'auth']);
 Route::get('/deconnecter', [ VisiteurController::class, 'logout']);
 
 Route::get('/listerFrais', [FraisController::class, 'listFrais']);
+Route::get('/ajouterFrais', [FraisController::class, 'addFrais']);
+
+Route::post('/validerFrais', [ FraisController::class, 'validFrais']);
